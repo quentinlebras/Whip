@@ -14,6 +14,7 @@ swiftc -o "$APP/Contents/MacOS/Whip" \
 # Copy resources
 cp Whip/Info.plist "$APP/Contents/Info.plist"
 cp Whip/Resources/logo.png "$APP/Contents/Resources/logo.png"
+cp Whip/Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 cp -r Whip/Resources/sounds "$APP/Contents/Resources/sounds"
 
 echo "Built $APP"
